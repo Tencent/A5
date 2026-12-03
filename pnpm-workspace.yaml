@@ -1,0 +1,5 @@
+packages:
+  - sdk
+  - llm-adapter
+  - harness
+  - plugins/*

@@ -1,0 +1,30 @@
+{
+  "name": "@a5/plugin-memory",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A5 built-in Memory plugin — markdown-based workspace + user-level memory",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean"
+  },
+  "dependencies": {
+    "@a5/sdk": "workspace:*",
+    "minisearch": "^7.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0"
+  }
+}

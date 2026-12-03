@@ -1,0 +1,39 @@
+{
+  "name": "@a5/sdk",
+  "version": "0.1.34",
+  "private": true,
+  "license": "MIT",
+  "description": "A5 shared types and plugin author runtime API",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./runtime": {
+      "types": "./dist/runtime.d.ts",
+      "import": "./dist/runtime.js"
+    },
+    "./ipc": {
+      "types": "./dist/ipc.d.ts",
+      "import": "./dist/ipc.js"
+    },
+    "./token": {
+      "types": "./dist/token.d.ts",
+      "import": "./dist/token.js"
+    }
+  },
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.95.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0"
+  }
+}

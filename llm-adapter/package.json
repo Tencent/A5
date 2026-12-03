@@ -1,0 +1,25 @@
+{
+  "name": "@a5/llm-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "In-process protocol adapters for LLM SDK transports",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "tsc -b --clean"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.95.0",
+    "@types/node": "^22.7.0"
+  }
+}

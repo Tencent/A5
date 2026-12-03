@@ -1,0 +1,22 @@
+# deps
+node_modules/
+.pnpm-store/
+
+# build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# logs / runtime
+*.log
+.DS_Store
+
+# editor
+.vscode/
+.idea/
+.local/
+
+# A5 runtime artifacts
+.a5/
+.e2e/
+

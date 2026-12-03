@@ -1,0 +1,22 @@
+{
+  "name": "a5",
+  "version": "0.3.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A5 — context-aware proactive personal agent that lives in your workspaces",
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "rm -rf harness/dist && tsc -b --clean && tsc -b",
+    "clean": "rm -rf harness/dist && tsc -b --clean",
+    "typecheck": "tsc -b --emitDeclarationOnly",
+    "harness": "node --enable-source-maps harness/dist/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "typescript": "^5.6.0"
+  }
+}

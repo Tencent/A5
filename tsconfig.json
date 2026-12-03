@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./sdk" },
+    { "path": "./llm-adapter" },
+    { "path": "./harness" },
+    { "path": "./plugins/memory" },
+    { "path": "./plugins/diff-engine" },
+    { "path": "./plugins/autodream" },
+    { "path": "./plugins/workspace-wiki" },
+    { "path": "./plugins/clock" }
+  ]
+}
